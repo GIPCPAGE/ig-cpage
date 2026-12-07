@@ -1,7 +1,7 @@
 {
   "resourceType": "ImplementationGuide",
   "id": "ig-cpage",
-  "url": "https://www.cpage.fr/interoperabilite/fhir//ImplementationGuide/ig-cpage",
+  "url": "https://www.cpage.fr/interoperabilite/fhir/ImplementationGuide/ig-cpage",
   "version": "0.1.0",
   "name": "IGTemplateCPage",
   "title": "Template IG CPage",
